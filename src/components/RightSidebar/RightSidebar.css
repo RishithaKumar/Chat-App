@@ -1,0 +1,131 @@
+.rs{
+    color: white;
+    background: #001030;
+    position: relative;
+    height: 75vh;
+    overflow-y: scroll;
+}
+.rs-profile{
+    padding-top: 60px;
+    text-align: center;
+    max-width: 70%;
+    margin: auto;
+}
+.rs-profile img{
+    width: 110px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+}
+.rs-profile h3{
+    font-size: 18px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin: 5px 0px;
+}
+.rs-profile p{
+    font-size: 10px;
+    opacity: 80%;
+    font-weight: 300;
+}
+.rs hr{
+    border-color: #ffffff50;
+    margin: 15px 0px;
+}
+.rs-media{
+    padding: 0px 20px;
+    font-size: 13px;
+}
+.rs-media div{
+    max-height: 180px;
+    overflow-y: scroll;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    margin-top: 8px;
+}
+.rs-media div img{
+    width: 60px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.rs button{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #077eff;
+    color: white;
+    border: none;
+    font-size: 12px;
+    font-weight: 300;
+    padding: 10px 65px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.rs-logout-mobile {
+    display: block;
+    width: 80%;
+    margin: 10px auto 20px auto;
+    background: #077eff;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 0;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.back-btn {
+  width: 80%;
+  margin: 10px auto 50px auto;
+  padding: 10px 0;
+  border: none;
+  border-radius: 20px;
+  background: #077eff;
+  color: white;
+  font-size: 14px;
+  display: block;
+  cursor: pointer;
+}
+
+
+.right-sidebar {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    padding-bottom: 100px; 
+}
+
+.logout-btn {
+    width: 70%;
+    margin: 0 auto;
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+}
+.rs .mobile-back-btn{
+    /* margin-bottom: 50px; */
+    width: 50%;
+    margin: 50px auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
