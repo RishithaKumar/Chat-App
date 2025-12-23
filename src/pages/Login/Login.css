@@ -1,11 +1,22 @@
-.login{
+/* .login{
     min-height: 100vh;
     background: url(/background.png) no-repeat;
     background-size: cover;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+} */
+.login{
+    min-height: 100vh;
+    background: url(/background.png) no-repeat center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* instead of space-evenly */
+    gap: 60px;
+    padding: 20px;
 }
+
 .login .logo{
     width: max(20vw,200px);
 }
@@ -54,4 +65,25 @@
     font-weight: 500;
     color: #077EFF;
     cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+    .login {
+        justify-content: center;
+        padding: 20px;
+        min-height: 100svh; /* prevents mobile cut issue */
+    }
+
+    /* HIDE LOGO */
+    .login .logo {
+        display: none;
+    }
+
+    /* FORM FIX */
+    .login-form {
+        width: 100%;
+        max-width: 360px;
+    }
 }

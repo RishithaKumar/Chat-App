@@ -55,3 +55,42 @@
     font-size: 15px;
     cursor: pointer;
 }
+
+
+
+@media (max-width: 768px) {
+
+    .profile {
+        padding: 20px;
+        min-height: 100svh;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        min-width: auto;
+        width: 100%;
+        max-width: 380px;
+        padding: 10px;
+    }
+
+    /* HIDE SIDE PREVIEW IMAGE */
+    .profile-pic {
+        display: none;
+    }
+
+    .profile form {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .profile input,
+    .profile textarea {
+        min-width: auto;
+        width: 100%;
+    }
+
+    .profile label {
+        justify-content: center;
+        text-align: center;
+    }
+}
